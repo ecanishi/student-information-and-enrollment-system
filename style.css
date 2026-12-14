@@ -1,0 +1,91 @@
+/* Sets the page's font, colors, spacing, and background */
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(239, 220, 235);
+    color:rgb(35, 18, 18);
+    margin: 1px;
+    padding: 1px;
+}
+/* Styles the form labels */
+label {
+    font-size: 15px;
+    display: block;
+    margin-bottom: 4px;
+}
+/* Centers and styles the main heading */
+h1 {
+    text-align: center;
+    color: rgb(57, 45, 54);
+    text-shadow: 2px 2px 4px rgba(220, 128, 211, 0.5);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/* Styles the section headings */
+h2, h3 {
+    color:rgb(57, 45, 54);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+/* Centers and styles the introductory text */
+.intro {
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(64, 28, 59);
+    font-size: 18px;
+    margin: 8px 0 15px;
+}
+/* Sets the form's size, background, corners, and shadow */
+form {
+    width: 90%;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(247, 204, 225); 
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 1px 10px 4px rgba(0, 0, 0, 0.1);
+}
+/* Styles the text fields and dropdown menus */
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #7a5d79;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: medium;
+    display: block;
+    margin-bottom: 12px;
+}
+/* Styles the section that displays submitted information */
+#resultsection {
+    font-size: 16px;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgb(247, 204, 225); 
+    border-radius: 20px;
+    border: 1px solid #7a5d79;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+/* Changes the button's background when the pointer is over it */
+button:hover {
+    background-color: rgb(116, 88, 113);
+}
+/* Styles and centers the submit button */
+button {
+    display: block;
+    width: 180px;
+    margin: 10px auto;
+    padding: 10px 15px;
+    background-color: #a77b9e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: medium;
+}
+/* Keeps the results section hidden until it is shown */
+#resultsection[hidden] {
+    display: none;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Enrollment Information</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Student Information and Enrollment Information</h1>
+    <p class="intro">Enter the name and student details below.</p>
+    <!-- Collects student and enrollment details -->
+    <form id="studentform">
+        <!-- Student details -->
+        <section>
+            <h2>Student Information</h2>
+
+            <label for="studentID"><strong>Student ID</strong></label>
+            <input type="text" id="studentID" name="studentID" required>
+
+            <label for="fullname"><strong>Full Name</strong></label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="course"><strong>Course</strong></label>
+            <input type="text" id="course" name="course" required>
+
+            <label for="yearlevel"><strong>Year Level</strong></label>
+            <select id="yearlevel" name="yearlevel" required>
+                <option value="">Select Year Level</option>
+                <option value="First Year">First Year</option>
+                <option value="Second Year">Second Year</option>
+                <option value="Third Year">Third Year</option>
+                <option value="Fourth Year">Fourth Year</option>
+            </select>
+        </section>
+        <!-- Enrollment details -->
+        <section>
+            <h2>Enrollment Information</h2>
+
+            <label for="subjectname"><strong>Subject Name</strong></label>
+            <input type="text" id="subjectname" name="subjectname" required>
+
+            <label for="enrollmentstatus"><strong>Enrollment Status</strong></label>
+            <select id="enrollmentstatus" name="enrollmentstatus" required>
+                <option value="">Select Enrollment Status</option>
+                <option value="Enrolled">Enrolled</option>
+                <option value="Pending">Pending</option>
+            </select>
+        </section>
+
+        <button type="submit">Submit Information</button>
+    </form>
+    <!-- Shows the submitted details -->
+    <section id="resultsection" hidden>
+        <h2>Student Information</h2>
+        <p id="displaystudentID"></p>
+        <p id="displayfullname"></p>
+        <p id="displaycourse"></p>
+        <p id="displayyearlevel"></p>
+
+        <h3>Enrollment Information</h3>
+        <p id="displaysubjectname"></p>
+        <p id="displayenrollmentstatus"></p>
+    </section>
+</body>
+</html>
